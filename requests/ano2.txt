@@ -1,0 +1,27 @@
+{
+    "text": "John's SSN is 123-45-6789 and email is john@gmail.com",
+    "pii_policy": {
+        "PERSON": {
+            "type": "replace",
+            "params": {
+                "new_value": "[PERSON]"
+            }
+        },
+        "US_SSN": {
+            "type": "mask",
+            "params": {
+                "masking_char": "*",
+                "chars_to_mask": 5,
+                "from_end": true
+            }
+        },
+        "EMAIL_ADDRESS": {
+            "type": "mask",
+            "params": {
+                "masking_char": "*",
+                "chars_to_mask": 6,
+                "from_end": true
+            }
+        }
+    }
+}
